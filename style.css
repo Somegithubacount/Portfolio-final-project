@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+nav {
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #4da3ff;
+}
+
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.content h1 {
+    margin-top: 0;
+}
+
+/* -------------------------------------- */
+/* HOBBY IMAGE GRID (ADD THIS SECTION)    */
+/* -------------------------------------- */
+
+.hobby-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.hobby-item {
+    text-align: center;
+}
+
+.hobby-item img {
+    width: 100%;
+    border-radius: 10px;
+    border: 4px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.hobby-item img:hover {
+    transform: scale(1.05);
+}
+
+.hobby-item p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+    .hobby-gallery {
+        grid-template-columns: 1fr;
+    }
+}
