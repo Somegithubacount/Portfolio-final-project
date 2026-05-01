@@ -35,9 +35,6 @@ nav a.active {
     margin-top: 0;
 }
 
-/* -------------------------------------- */
-/* HOBBY IMAGE GRID (ADD THIS SECTION)    */
-/* -------------------------------------- */
 
 .hobby-gallery {
     display: grid;
@@ -67,7 +64,7 @@ nav a.active {
     font-weight: bold;
 }
 
-/* Responsive layout for mobile */
+
 @media (max-width: 768px) {
     .hobby-gallery {
         grid-template-columns: 1fr;
